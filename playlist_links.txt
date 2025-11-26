@@ -1,0 +1,240 @@
+================================================================================
+ДОБАВЛЕНО: 2025-11-26 14:12:33
+ПЛЕЙЛИСТ: https://www.youtube.com/playlist?list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+================================================================================
+
+Ссылки на видео из плейлиста:
+--------------------------------------------------
+ 1. ✅ Введение. 1 Знакомство с курсом "Школа системного администратора. Подготовительный курс".
+    https://www.youtube.com/watch?v=u7HzcyCb9qU&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+ 2. ✅ Введение. 2  Идеология работы инженера
+    https://www.youtube.com/watch?v=J8KfqW5WsPI&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+ 3. ✅ Глава 1. 01 Обзор главы
+    https://www.youtube.com/watch?v=-Z_ekg87-HM&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+ 4. ✅ Глава 1. 02 Основы
+    https://www.youtube.com/watch?v=7mCE6gfL68w&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+ 5. ✅ Глава 1. 03 Модель OSI
+    https://www.youtube.com/watch?v=DcV3HY6lFP4&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+ 6. ✅ Глава 1. 04 Прикладной, представления и сеансовый уровни
+    https://www.youtube.com/watch?v=8QTUseNItIY&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+ 7. ✅ Глава 1. 05 Транспортный уровень
+    https://www.youtube.com/watch?v=Lr5E9WUVAzE&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+ 8. ✅ Глава 1. 06 Сетевой уровень
+    https://www.youtube.com/watch?v=S4T2gZsMUd0&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+ 9. ✅ Глава 1. 07 Канальный уровень
+    https://www.youtube.com/watch?v=cD4rcmjsdXA&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+10. ✅ Глава 1. 08 Физический уровень
+    https://www.youtube.com/watch?v=_GhHpv2O2uQ&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+11. ✅ Глава 1. 09 Модель OSI, первые 4 уровня
+    https://www.youtube.com/watch?v=QLfAjXPn5ew&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+12. ✅ Глава 1. 10 Модель TCP/IP
+    https://www.youtube.com/watch?v=ffwGx-e-y94&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+13. ✅ Глава 1. 11 Домен коллизий и широковещательный домен
+    https://www.youtube.com/watch?v=PGMDg3DYVnE&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+14. ✅ Глава 1. 12 Вопросы для самопроверки
+    https://www.youtube.com/watch?v=x95GOLnpsJ8&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+15. ✅ Глава 1. 13 IP адресация IPv4, часть 1
+    https://www.youtube.com/watch?v=jgB-SP3b7Bw&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+16. ✅ Глава 1. 14 IP адресация IPv4, часть 1, домашнее задание и ответы для Youtube
+    https://www.youtube.com/watch?v=9MXxn11xQoA&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+17. ✅ Глава 1. 15 IP адресация IPv4, часть 2
+    https://www.youtube.com/watch?v=jCaR4nzntUY&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+18. ✅ Глава 1. 16 IP адресация IPv4, часть 2, домашнее задание и ответы для Youtube
+    https://www.youtube.com/watch?v=CoKhhRpx8NY&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+19. ✅ Глава 1. 17 IP адресация IPv4, часть 3
+    https://www.youtube.com/watch?v=FxrWQ7AZRGs&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+20. ✅ Глава 1. 18 IP адресация IPv4, часть 3, домашнее задание и ответы для Youtube
+    https://www.youtube.com/watch?v=uX2gP7KOH_Q&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+21. ✅ Глава 1. 19 IP адресация IPv4, часть 4
+    https://www.youtube.com/watch?v=mQCP_sCQBIE&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+22. ✅ Глава 1. 20 1 IP адресация IPv4, часть 4, домашнее задание и ответы для Youtube
+    https://www.youtube.com/watch?v=8_AjM2fsNJQ&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+23. ✅ Глава 1. 21 IP адресация IPv4, часть 5
+    https://www.youtube.com/watch?v=I2U4xhgsK6M&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+24. ✅ Глава 1. 22 IP адресация IPv4, часть 5, домашнее задание и ответы для Youtube
+    https://www.youtube.com/watch?v=PXmLrGynd-Y&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+25. ✅ Глава 1. 23 NAT
+    https://www.youtube.com/watch?v=PcQeWBhKCFs&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+26. ✅ Глава 1. 24 Сетевые службы
+    https://www.youtube.com/watch?v=ot_1rmu93KM&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+27. ✅ Глава 1. 25 DNS
+    https://www.youtube.com/watch?v=bSbcvXWVLVI&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+28. ✅ Глава 1. 26 VLAN
+    https://www.youtube.com/watch?v=9sRLISAldVo&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+29. ✅ Глава 1. 27 VPN
+    https://www.youtube.com/watch?v=9lIQMGsD92A&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+30. ✅ Глава 1. 28 Беспроводные сети Wi Fi, часть 1
+    https://www.youtube.com/watch?v=-f0byT8xyD8&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+31. ✅ Глава 1. 29 Беспроводные сети Wi Fi, часть 2
+    https://www.youtube.com/watch?v=VA1Ms9EDlCU&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+32. ✅ Глава 1. 30 Сетевое оборудование
+    https://www.youtube.com/watch?v=VeWiGy6OdwM&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+33. ✅ Глава 1. 31 Суммарная информация
+    https://www.youtube.com/watch?v=7vZw6niNWgU&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+34. ✅ Глава 1. 32 Как получить продолжение курса?
+    https://www.youtube.com/watch?v=kH3clmHv8NU&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+
+--------------------------------------------------
+ПРОСТОЙ СПИСОК ССЫЛОК (для копирования):
+--------------------------------------------------
+https://www.youtube.com/watch?v=u7HzcyCb9qU&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=J8KfqW5WsPI&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=-Z_ekg87-HM&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=7mCE6gfL68w&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=DcV3HY6lFP4&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=8QTUseNItIY&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=Lr5E9WUVAzE&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=S4T2gZsMUd0&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=cD4rcmjsdXA&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=_GhHpv2O2uQ&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=QLfAjXPn5ew&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=ffwGx-e-y94&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=PGMDg3DYVnE&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=x95GOLnpsJ8&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=jgB-SP3b7Bw&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=9MXxn11xQoA&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=jCaR4nzntUY&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=CoKhhRpx8NY&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=FxrWQ7AZRGs&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=uX2gP7KOH_Q&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=mQCP_sCQBIE&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=8_AjM2fsNJQ&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=I2U4xhgsK6M&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=PXmLrGynd-Y&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=PcQeWBhKCFs&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=ot_1rmu93KM&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=bSbcvXWVLVI&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=9sRLISAldVo&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=9lIQMGsD92A&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=-f0byT8xyD8&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=VA1Ms9EDlCU&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=VeWiGy6OdwM&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=7vZw6niNWgU&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+https://www.youtube.com/watch?v=kH3clmHv8NU&list=PL4p9O5LPYFNvI9LqzS8QKgoeu98QOMTWu
+
+
+================================================================================
+ДОБАВЛЕНО: 2025-11-26 14:13:15
+ПЛЕЙЛИСТ: https://www.youtube.com/playlist?list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+================================================================================
+
+Ссылки на видео из плейлиста:
+--------------------------------------------------
+ 1. Курсы системного администратора- урок 1 из 21
+    https://www.youtube.com/watch?v=pJWrhp57lRo&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+ 2. Курсы системного администратора- урок 2 из 21
+    https://www.youtube.com/watch?v=j6hynR4v25M&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+ 3. Курсы системного администратора- урок 3 из 21
+    https://www.youtube.com/watch?v=edyCQqCxNk8&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+ 4. Курсы системного администратора- урок 5 из 21
+    https://www.youtube.com/watch?v=MNMij4jVpuI&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+ 5. Курсы системного администратора- урок 6 из 21
+    https://www.youtube.com/watch?v=ju6MA7mb5eE&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+ 6. Курсы системного администратора- урок 7 из 21
+    https://www.youtube.com/watch?v=DoAs5-uSElA&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+ 7. Курсы системного администратора- урок 8 из 21
+    https://www.youtube.com/watch?v=dUl0Mbii9ok&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+ 8. Курсы системного администратора- урок 9 из 21
+    https://www.youtube.com/watch?v=WrPQNu3oQGE&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+ 9. Курсы системного администратора- урок 10 из 21
+    https://www.youtube.com/watch?v=e_kSYUrjVuw&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+10. Курсы системного администратора- урок 11 из 21
+    https://www.youtube.com/watch?v=pVzAeTcAfts&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+11. Курсы системного администратора- урок 12 из 21
+    https://www.youtube.com/watch?v=FtJX6HOjHyI&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+12. Курсы системного администратора- урок 13 из 21
+    https://www.youtube.com/watch?v=WSjRt2KA_c8&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+13. Курсы системного администратора- урок 14 из 21
+    https://www.youtube.com/watch?v=jWURwbf5Wag&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+14. Курсы системного администратора- урок 15 из 21
+    https://www.youtube.com/watch?v=ST9iuiJJlN4&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+15. Курсы системного администратора- урок 16 из 21
+    https://www.youtube.com/watch?v=aw-txJKitBE&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+16. Курсы системного администратора- урок 17 из 21
+    https://www.youtube.com/watch?v=SU9gV4_MmcA&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+17. Курсы системного администратора- урок 18 из 21
+    https://www.youtube.com/watch?v=cF0tMZlMl5I&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+18. Курсы системного администратора- урок 19 из 21
+    https://www.youtube.com/watch?v=2BjtaJM2moQ&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+19. Курсы системного администратора- урок 20 из 21
+    https://www.youtube.com/watch?v=m3TPmuPEsXo&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+20. Курсы системного администратора- урок 21 из 21
+    https://www.youtube.com/watch?v=3jfR_PzgWas&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+
+
+--------------------------------------------------
+ПРОСТОЙ СПИСОК ССЫЛОК (для копирования):
+--------------------------------------------------
+https://www.youtube.com/watch?v=pJWrhp57lRo&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=j6hynR4v25M&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=edyCQqCxNk8&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=MNMij4jVpuI&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=ju6MA7mb5eE&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=DoAs5-uSElA&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=dUl0Mbii9ok&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=WrPQNu3oQGE&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=e_kSYUrjVuw&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=pVzAeTcAfts&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=FtJX6HOjHyI&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=WSjRt2KA_c8&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=jWURwbf5Wag&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=ST9iuiJJlN4&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=aw-txJKitBE&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=SU9gV4_MmcA&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=cF0tMZlMl5I&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=2BjtaJM2moQ&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=m3TPmuPEsXo&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
+https://www.youtube.com/watch?v=3jfR_PzgWas&list=PLAnIJ5562kyuBmtCOtFMJMu38sMT7SJlD
