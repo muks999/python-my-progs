@@ -1,6 +1,7 @@
 import requests
 import re
 import datetime
+import csv
 
 def extract_playlist_id(playlist_url):
     """
@@ -101,11 +102,11 @@ def save_links_to_file(videos, playlist_url, filename, append=False):
     """
     try:
         mode = 'a' if append else 'w'  # Режим дозаписи или перезаписи
-        with open(filename, mode, encoding='utf-8') as f:
+        with open(filename, mode, newline='', encoding='utf-8') as f:
             # Если дозаписываем, добавляем разделитель
             if append:
                 f.write("\n\n" + "=" * 80 + "\n")
-                f.write(f"ДОБАВЛЕНО: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
+                f.write(f"ДОБАВЛЕНО: {datetime.date.today().strftime('%Y-%m-%d')}\n")    
                 f.write(f"ПЛЕЙЛИСТ: {playlist_url}\n")
                 f.write("=" * 80 + "\n\n")
             
@@ -122,14 +123,16 @@ def save_links_to_file(videos, playlist_url, filename, append=False):
             f.write("\n" + "-" * 50 + "\n")
             f.write("ПРОСТОЙ СПИСОК ССЫЛОК (для копирования):\n")
             f.write("-" * 50 + "\n")
-            
+            writer = csv.writer(f)
+            if not append:
+                writer.writerow(['URL', 'Название', 'ID видео'])
             # Вторая часть: простой список ссылок (по одной на строку)
             for video in videos:
                 if isinstance(video, dict):
                     f.write(f"{video.get('url', 'Ссылка недоступна')}\n")
                 else:
                     f.write(f"{str(video)}\n")
-                    
+                writer.writerow([video['url'], video['title'], video['id']])    
         action = "дописаны" if append else "сохранены"
         print(f"Ссылки {action} в файл: {filename}")
     except Exception as e:
